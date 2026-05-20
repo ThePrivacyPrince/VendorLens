@@ -1,0 +1,44 @@
+{
+  "vendor_name": "Datadog",
+  "vendor_url": "https://www.datadoghq.com",
+  "trust_center_url": "https://trust.datadoghq.com",
+  "category": "observability",
+  "data_classification": "confidential",
+  "system_access": "read",
+  "user_population_affected": "all",
+  "business_criticality": "high",
+  "data_residency": "us",
+  "compliance_signals": {
+    "soc2_type2": {"present": true, "current": true, "as_of": "2025-08-15"},
+    "iso_27001": {"present": true, "current": true, "as_of": "2025-06-30"},
+    "hipaa": {"present": true, "current": true, "as_of": "2025-09-01"},
+    "pci_dss": {"present": true, "current": true, "as_of": "2025-07-20"},
+    "nydfs_500": {"present": false},
+    "glba": {"present": false}
+  },
+  "trust_center_present": true,
+  "logical_access": {
+    "scim": true,
+    "saml_sso": true,
+    "mfa_enforcement": true,
+    "rbac": true,
+    "audit_logs": true
+  },
+  "api_security": {
+    "rate_limiting": true,
+    "oauth2": true,
+    "api_keys_rotatable": true
+  },
+  "crypto_posture": {
+    "tls_minimum": "1.2",
+    "encryption_at_rest": "AES-256",
+    "key_management": "AWS KMS",
+    "hsm_backed": false
+  },
+  "breach_history": {
+    "public_breaches": 1,
+    "most_recent": "2023-08",
+    "scoped": true,
+    "notes": "Limited customer impact, contained within hours, full disclosure published"
+  }
+}
